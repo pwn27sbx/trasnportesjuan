@@ -58,8 +58,8 @@ const servicesData = [
     subtitle: 'EXPERIENCIA DE AUTOR',
     desc: 'Descubra el Monasterio de Santa Catalina y la majestuosa Ruta del Sillar en vehículos de alta gama. Un viaje sensorial por la Ciudad Blanca diseñado para cautivar.',
     bgColor: '#E8DED1',
-    image1: '/public/img/vertical1.jpg',
-    image2: '/public/img/horizontal1.webp',
+    image1: '/img/vertical1.jpg',
+    image2: '/img/horizontal1.webp',
     icon: <MapPin className="w-5 h-5" />
   },
   {
@@ -79,7 +79,7 @@ const servicesData = [
     desc: 'Su llegada al aeropuerto Rodríguez Ballón debe ser impecable. Monitoreo de vuelos en tiempo real y recepción personalizada justo en la puerta de salida.',
     bgColor: '#D0E1E9',
     image1: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1000&auto=format&fit=crop',
-    image2: '/public/img/horizontal3.png', // IMAGEN CORREGIDA Y VERIFICADA
+    image2: '/img/horizontal3.png', // IMAGEN CORREGIDA Y VERIFICADA
     icon: <Plane className="w-5 h-5" />
   },
   {
@@ -88,8 +88,8 @@ const servicesData = [
     subtitle: 'LOGÍSTICA EFICIENTE',
     desc: 'Flota moderna de sprinters y minivans para empresas y convenciones. Garantizamos la puntualidad y seguridad de su equipo en cada trayecto.',
     bgColor: '#C5D0D3',
-    image1: '/public/img/vertical4.jpg',
-    image2: '/public/img/horizontal4.jpg',
+    image1: '/img/vertical4.jpg',
+    image2: '/img/horizontal4.jpg',
     icon: <Users className="w-5 h-5" />
   }
 ];
