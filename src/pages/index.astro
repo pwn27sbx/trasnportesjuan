@@ -1,11 +1,18 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+// Importa tu componente de React
+import ArequipaTransport from "../components/ArequipaTransport.jsx";
+import "../styles/global.css";
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AQPremium | Transporte de Alta Gama en Arequipa</title>
+  </head>
+  <body class="bg-[#FAFAFA]">
+    <!-- El atributo client:load es CRUCIAL para que React funcione en Astro -->
+    <ArequipaTransport client:load />
+  </body>
+</html>
